@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lk app *)",
+      "Read(//Users/lakshmi/go/**)",
+      "Bash(gh search *)",
+      "WebFetch(domain:github.com)",
+      "Read(//var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/**)",
+      "Read(//private/var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/**)",
+      "Bash(cp /var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/agent.py /Users/lakshmi/Documents/vobiz-livekit-agent/agent.py)",
+      "Bash(cp /var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/taskfile.yaml /Users/lakshmi/Documents/vobiz-livekit-agent/taskfile.yaml)",
+      "Bash(cp /var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/LICENSE /Users/lakshmi/Documents/vobiz-livekit-agent/LICENSE.livekit-template)",
+      "Bash(cp /var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/renovate.json /Users/lakshmi/Documents/vobiz-livekit-agent/renovate.json)",
+      "Bash(cp -R /var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4/outbound-caller-python/.github /Users/lakshmi/Documents/vobiz-livekit-agent/.github)"
+    ],
+    "additionalDirectories": [
+      "/private/var/folders/3k/g3rbpsbx46dd44zx221hfb980000gn/T/tmp.p3BD68kgi4"
+    ]
+  }
+}

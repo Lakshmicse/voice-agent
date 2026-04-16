@@ -1,0 +1,19 @@
+[project]
+name = "vobiz-livekit-agent"
+version = "0.1.0"
+description = "Python workspace for LiveKit inbound SIP telephony via VOBIZ"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.dependencies]
+fastapi = "^0.109.0"
+uvicorn = { extras = ["standard"], version = "^0.23.0" }
+python-dotenv = "^1.0.0"
+livekit-server-sdk = "^1.0.0"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
